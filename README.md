@@ -23,7 +23,7 @@ This task demonstrates the concept of **Infrastructure-as-a-Service (IaaS)**.
 
 ### ⚙️ 3. Terminal Output – Commands Executed
 Commands executed to verify connectivity:
-bash
-uname -a
-ls
-whoami
+1.bash
+2.uname -a
+3.ls
+4.whoami
